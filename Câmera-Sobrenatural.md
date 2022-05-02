@@ -1,3 +1,4 @@
+# Use cases
 ### Descrição
 Através da câmera do celular, o usuário deve capturar os fantasmas através de um botão na tela
 
