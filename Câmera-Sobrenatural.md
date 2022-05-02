@@ -20,4 +20,4 @@ O usuário irá mover com a câmera para pegar os fantasmas
 
 4. Quando capturado um fantasma, esse fantasma é armazenado em um banco de dados
 
-5. Repita os passos de 1 a 4 para qualquer usuário que acessar o aplicativo
+ 
