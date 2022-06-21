@@ -6,7 +6,7 @@ Através da câmera do celular, o usuário deve capturar os fantasmas através d
 O único ator envolvido nesta parte é o Usuário, já que ele é quem vai coordenar a câmera
 
 ### Pré-condições
-O usuário precisa acessar algum dispositivo que contenha uma câmera, tipo um telefone celular.
+O usuário precisa ter o app do Inaterror instalado e precisa acessar algum dispositivo que contenha uma câmera, tipo um telefone celular.
 
 ### Pós-condições
 O usuário irá mover com a câmera para pegar os fantasmas, se o fantasma não for capturado, o jogo irá encerrar e uma animação será mostrada.
